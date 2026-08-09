@@ -1,6 +1,5 @@
 {
   "buildCommand": "bun run build:web",
   "outputDirectory": "apps/web/.next",
-  "framework": "nextjs",
-  "nodeVersion": "20.x"
+  "framework": "nextjs"
 }
