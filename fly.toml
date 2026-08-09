@@ -1,4 +1,4 @@
-app = "opencut-ai"
+app = "opencut-ai-matia-2025"
 primary_region = "iad"
 
 [build]
