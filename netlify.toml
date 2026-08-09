@@ -1,0 +1,16 @@
+[build]
+  command = "bun run build:web"
+  publish = "apps/web/.next"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[env]
+  NEXT_PUBLIC_SITE_URL = "https://opencut-ai.netlify.app"
+  NEXT_PUBLIC_AI_BACKEND_URL = "http://localhost:8420"
+  NODE_ENV = "production"
